@@ -1,5 +1,5 @@
-# Budget-Tracker-2-version-
-This is a budget tracker for simple budgeting and expenses. This have 2 types, the other one is a complete, budget-tracker with summaries and chart. And the other one is a simple, filipino-based, budget tracker with a simple summary and a doughnut chart for summary of expenses. 
+# Budget-Tracker-excel (2-version)
+This is an excel budget tracker for simple budgeting and expenses. This have 2 types, the other one is a complete, budget-tracker with summaries and chart. And the other one is a simple, filipino-based, budget tracker with a simple summary and a doughnut chart for summary of expenses. 
 
 ## VERSION 1
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d80eec65-5940-4832-84d1-0654c259e71e" />
